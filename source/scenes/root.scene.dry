@@ -186,7 +186,7 @@ Q.nationalism = 60;
 // socialism vs capitalism
 Q.socialism = 40;
 // pro-republic vs anti-republic
-Q.pro_republic = 59;
+Q.pro_republic = 89;
 
 Q.emergency_rule = 0;
 
@@ -362,14 +362,14 @@ Q.unemployed_dnvp = 5;
 Q.unemployed_nsdap = 15;
 Q.unemployed_other = 9;
 
-Q.catholics_spd = 15;
-Q.catholics_kpd = 2;
-Q.catholics_z = 50;
+Q.catholics_spd = 75;
+Q.catholics_kpd = 12;
+Q.catholics_z = 3;
 Q.catholics_ddp = 0;
-Q.catholics_dvp = 5;
-Q.catholics_dnvp = 5;
+Q.catholics_dvp = 0;
+Q.catholics_dnvp = 0;
 Q.catholics_nsdap = 0;
-Q.catholics_other = 12;
+Q.catholics_other = 10;
 
 
 // Current Reichstag composition
@@ -378,31 +378,31 @@ Q.catholics_other = 12;
 // note: the Z figures also include the BVP (Bavarian people's party)
 // since they were ideologically similar, but they were separate parties.
 // They did not have a CDU/CSU-style relationship.
-Q.spd_r = 26;
-Q.kpd_r = 9;
-Q.z_r = 17;
-Q.ddp_r = 6;
-Q.dvp_r = 10;
-Q.dnvp_r = 20;
-Q.nsdap_r = 3;
-Q.other_r = 9;
+Q.spd_r = 0;
+Q.kpd_r = 0;
+Q.z_r = 0;
+Q.ddp_r = 0;
+Q.dvp_r = 0;
+Q.dnvp_r = 0;
+Q.nsdap_r = 0;
+Q.other_r = 0;
 
 // diff from prev
-Q.old_spd_r = 26;
-Q.old_kpd_r = 9;
-Q.old_z_r = 17;
-Q.old_ddp_r = 6;
-Q.old_dvp_r = 10;
-Q.old_dnvp_r = 20;
-Q.old_nsdap_r = 3;
-Q.old_other_r = 9;
+Q.old_spd_r = 0;
+Q.old_kpd_r = 0;
+Q.old_z_r = 0;
+Q.old_ddp_r = 0;
+Q.old_dvp_r = 0;
+Q.old_dnvp_r = 0;
+Q.old_nsdap_r = 0;
+Q.old_other_r = 0;
 
 // sapd isn't formed yet, but it may be formed
 Q.sapd_r = 0;
 Q.old_sapd_r = 0;
 
 // for changing the DDP's name to the DStP
-Q.ddp_name = "DDP";
+Q.ddp_name = "FLP";
 
 // array of objects of the form {date: Date(), spd: 10, kpd: 12, ...} for each election
 Q.election_records = [];
@@ -413,9 +413,9 @@ Q.economic_records = [];
 
 
 // State of the government
-Q.president = "Hindenburg";
+Q.president = "Artor Wisci";
 // starting chancellor: Wilhelm Marx
-Q.chancellor = "Marx";
+Q.chancellor = "Tory";
 Q.chancellor_party = 'Z';
 Q.spd_in_government = 0;
 Q.z_in_government = 1;
@@ -663,13 +663,11 @@ Q.stampfer_advisor = 0; // Friedrich Stampfer
 set-bg: img/map_2.jpg
 new-page: true
 
-> *"The instability of the first Sordish Republic was a vital lesson for the conservative movement. When I was Speaker of the Assembly, the honorable Artor S. Wisci pursued a nonsensical policy of accomodation towards the socialists. In my opinion, we know now that if we had a leader like Colonel Soll back then, the Sordish Civil War would not have happened."*
+> *"The instability of the first Sordish Republic was a vital lesson for the conservative movement. When I was Speaker of the Assembly, the honorable Artor S. Wisci pursued a nonsensical policy of accomodation towards the socialists. We know now that if we had a leader like Colonel Soll back then, the Sordish Civil War would not have happened."*
 
  - Alexander Randolph Tory, *The First Sordish Republic*, 1934
 
-This is a free fan game mod of Autumn Chen's Social Democracy about the hit political simulation Suzerain. This free fan mod is not associated with Torpor Games in any sense.
-
-For more information on the politics and government of the German Republic, see the "Library" page on the top left. If this is your first time playing the game, it is strongly recommended that you read at least some of this information.
+This is a free fan game mod of Autumn Chen's Social Democracy about the hit political simulation Suzerain. This free fan mod is not associated with Torpor Games.
 
 - @1928_easy: Begin (easy difficulty)
 - @1928_main: Begin (normal difficulty)
