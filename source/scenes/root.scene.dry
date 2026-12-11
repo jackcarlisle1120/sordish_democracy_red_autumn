@@ -6,7 +6,7 @@ go-to: post_event if started = 1; start_menu if started = 0
 new-page: true
 go-to: start_menu_2
 
-= Social Democracy: An Alternate History
+= Sordish Democracy: Last Days of Sordland
 
 @start_menu_2
 
@@ -21,7 +21,7 @@ on-arrival: {!
 Q.started = 1;
 // time elapsed (in months)
 Q.time = 1;
-Q.year = 1928;
+Q.year = 1923;
 Q.month = 1;
 // how many actions have been taken this month?
 Q.month_actions = 0;
@@ -663,11 +663,11 @@ Q.stampfer_advisor = 0; // Friedrich Stampfer
 set-bg: img/map_2.jpg
 new-page: true
 
-> *"Such a general development cannot be attributed to the false tactics of any single party or to the mistakes of individual leaders. On the contrary, the conduct of individual leaders is determined largely by the sentiments of the people as a whole. It would be erroneous, however, to regard the sentiments of the moment as reflecting the natural make-up and character of the people. They are merely the consequence of the special circumstances which have brought about this profound degradation of the entire nation."*
+> *"The instability of the first Sordish Republic was a vital lesson for the conservative movement. When I was Speaker of the Assembly, the honorable Artor S. Wisci pursued a nonsensical policy of accomodation towards the socialists. In my opinion, we know now that if we had a leader like Colonel Soll back then, the Sordish Civil War would not have happened."*
 
- - Karl Kautsky, *Hitlerism and Social Democracy*, 1934
+ - Alexander Randolph Tory, *The First Sordish Republic*, 1934
 
-This is a game of alternate history. While historical accuracy is a major concern, keep in mind that this is a *game*, and that any divergence from actual events will necessarily have to involve some element of make-believe. Nevertheless, please let the author know if there are any glaring mistakes.
+This is a free fan game mod of Autumn Chen's Social Democracy about the hit political simulation Suzerain. This free fan mod is not associated with Torpor Games in any sense.
 
 For more information on the politics and government of the German Republic, see the "Library" page on the top left. If this is your first time playing the game, it is strongly recommended that you read at least some of this information.
 
@@ -722,8 +722,7 @@ go-to: main if hand_size == 3; main.main_easy if hand_size == 4
 
 = 1928
 
-It is a bright time for German democracy. After a period of struggle, inflation is finally under control, and the economy is expanding steadily. In foreign policy, we have reached agreements with the Western powers and the Soviet Union that might make genuine peace a reality. 
+It is a bright time for Sordish Democracy. Artor S. Wisci's proclamation of the Sordish Republic has led to liberty and chaos as Sords prepare to head to the polls in its first election. It remains to be seen whether or not a stable majority can be formed 
 
-Now, the task of Social Democracy is to prepare for the next election. The bourgeois-right government of Wilhelm Marx is unpopular, and we stand to gain. Perhaps the next government will have a socialist majority.
-
+You play as the Sordish Social Democratic Party of Sordland (SSDP). Parties such as the Communist Party of Sordland (CPS), Bludish Freedom Party (BFP) and Sordish National Party (SNP) seek to collapse the government altogether, while parties such as the Republican Union Party (RUP) and Free Liberal Party (FLP) seek to build a modern democratic state. Sordland's first elections will see its democracy tested, and its resolve displayed.
 
